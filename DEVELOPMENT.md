@@ -1,6 +1,6 @@
 # cache.box development
 
-Use Node.js 22 or newer. The site builds with Node's standard library. Wrangler is a pinned development dependency for the Cloudflare commands.
+Use Node.js 22.12.0 or newer. The site builds with Node's standard library. Wrangler is a pinned development dependency for the Cloudflare commands.
 
 ```sh
 npm ci
