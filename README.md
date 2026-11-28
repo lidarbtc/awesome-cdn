@@ -106,7 +106,7 @@ A personal shortlist of CDNs for individual developers and startups, with practi
   - Volume Network 10 PoP
     - First 500TB: $0.005/GB
     - From 500TB-1PB: $0.004/GB
-    - From 1PB-2PB: Confirm pricing; the pricing page lists $0.002/GB, but the [docs](https://bunny.net/docs/cdn/pricing) list $0.003/GB.
+    - From 1PB-2PB: $0.002/GB
     - From 2PB+: Contact sales team.
 - Video streaming allowed?
   - Yes
@@ -165,7 +165,7 @@ A personal shortlist of CDNs for individual developers and startups, with practi
   - Pricing is insanely expensive.
   - But no one pays full price for that, so reach out to sales and ask for enterprise pricing.
 - Network capacity
-  - [622 Tbps connected global capacity](https://www.fastly.com/network-map) (2026.06).
+  - [655 Tbps connected global capacity](https://www.fastly.com/network-map) (2026.09.30).
 - Have a free plan?
   - Yes, 100GB and 1 million requests/month.
 - Pricing

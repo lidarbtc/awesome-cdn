@@ -42,13 +42,13 @@ test('Volume calculates the verified first tier and withholds unconfirmed discou
   }
 });
 
-test('conflicting Volume rates remain unresolved instead of being extrapolated', () => {
-  for (const trafficTB of [1000.001, 1500, 2001]) {
+test('Volume shows the 1–2 PB rate within that tier and leaves the total open', () => {
+  for (const [trafficTB, showsRate] of [[999.999, false], [1000, true], [1500, true], [2000, false], [2001, false]]) {
     const result = estimate('bunny-volume', trafficTB);
     assert.equal(result.monthlyCost, null);
     assert.equal(result.eligible, false);
     assert.deepEqual(result.breakdown, []);
-    assert.ok(result.notes.some((note) => note.includes('conflicts')));
+    assert.equal(result.notes.some((note) => note.includes('$0.002/GB')), showsRate);
   }
 });
 
@@ -82,7 +82,8 @@ test('results include source provenance, exclusions, and a reconcilable monetary
   for (const plan of calculatorPlans) {
     const result = estimate(plan.id, 25.731, 43);
     assert.equal(result.currency, 'USD');
-    assert.equal(result.verifiedAt, '2026-10-10');
+    assert.equal(result.verifiedAt, plan.verifiedAt);
+    assert.match(result.verifiedAt, /^\d{4}-\d{2}-\d{2}$/);
     assert.match(result.source.url, /^https:\/\//);
     assert.equal(result.eligible, true);
     assert.equal(result.monthlyCost, Math.round(result.breakdown.reduce((sum, line) => sum + line.amount, 0) * 100) / 100);

@@ -1,6 +1,5 @@
 /**
  * Public CDN delivery estimates. All input traffic uses decimal TB (1,000 GB).
- * Prices were checked against the linked vendor pages on 2026-10-10.
  * These estimates exclude tax, origin egress, storage, and optional products.
  */
 
@@ -27,7 +26,7 @@ export const calculatorPlans = [
     description: 'Smaller network · $0.005/GB for the first 500 TB',
     pricingModel: 'Global pay as you go',
     source: bunnySource,
-    verifiedAt: VERIFIED_AT,
+    verifiedAt: '2026-11-28',
   },
   {
     id: 'cdn77-growth',
@@ -106,11 +105,10 @@ export function estimatePlan(planId, input = {}) {
       result.notes.push('The regional mix does not change the published Volume rate.');
       if (trafficTB > 500) {
         result.eligible = false;
-        result.notes.push('Confirm billing above 500 TB: the public tables do not establish how discounts apply to usage across tiers.');
-        if (trafficTB > 1000) {
-          result.notes.push('The 1–2 PB rate also conflicts: the pricing page lists $0.002/GB and the documentation lists $0.003/GB.');
+        result.notes.push('Confirm how tier discounts apply above 500 TB.');
+        if (trafficTB >= 1000 && trafficTB < 2000) {
+          result.notes.push('The 1–2 PB rate is $0.002/GB.');
         }
-        result.notes.push('Ask Bunny to confirm the applicable rate and billing method.');
         return result;
       }
       result.breakdown.push({ label: 'First 500 TB · $0.005/GB', amount: money(trafficGB * 0.005) });

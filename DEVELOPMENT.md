@@ -39,7 +39,7 @@ Deployment uploads the generated assets and attaches `cache.box` as the Worker's
 
 - `src/data/providers.js` combines provider identities with the reviewed records in `src/data/verified/`. Each record includes primary-source URLs, field coverage, review date, and verification status. Detailed evidence and unresolved conflicts are in `research/verification-2026-10-10/`.
 - Provider views, navigation, and other pages are rendered by `src/views.js`. Browser interactions live in `src/app.js`, and visual styling in `src/styles.css`.
-- Pricing estimates use the supported public rates and state exclusions in each breakdown. Bunny Volume estimates stop above 500 TB because its public tables do not establish how the discounted tiers apply, and its published 1–2 PB rates conflict.
+- Pricing estimates use the supported public rates and state exclusions in each breakdown. Bunny Volume estimates stop above 500 TB because its public tables do not establish how the discounted tiers apply.
 - Korea coverage and Lab pages describe evidence and measurement requirements. A listed location is not evidence of a measured route or latency; this preview does not invent benchmark results.
 - Compare, calculator, and unfinished Lab pages are excluded from the sitemap and marked `noindex`. Review evidence and metadata before a public launch.
 

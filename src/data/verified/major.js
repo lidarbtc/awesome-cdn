@@ -39,7 +39,7 @@ export default [
     pricingNotes: [
       '$1 monthly minimum; no CDN request fees. The trial lasts 14 days or until its credit is spent: $20 without a card, $50 with a card.',
       'Standard: Europe and North America $0.01/GB; Asia and Oceania $0.03/GB; South America $0.045/GB; Middle East and Africa $0.06/GB.',
-      'Volume: first 500 TB $0.005/GB; 500 TB–1 PB $0.004/GB. Confirm pricing above 1 PB: the pricing page and documentation disagree.',
+      'Volume costs $0.005/GB for the first 500 TB, $0.004/GB from 500 TB to 1 PB, and $0.002/GB from 1 to 2 PB.',
     ],
     networkNote: "119 Standard PoPs, 10 Volume PoPs, and 250+ Tbps of network capacity.",
     networkCapacity: {"display": "250+ Tbps", "valueTbps": 250, "metric": "Published global network/backbone capacity", "status": "verified", "claimedAt": null, "checkedAt": "2026-10-10"},
@@ -49,7 +49,7 @@ export default [
       { label: 'Trial terms', url: 'https://bunny.net/docs/faq', fields: ['freeTier'] },
       { label: 'Network', url: 'https://bunny.net/network/', fields: ['network'] },
     ],
-    reviewedAt: '2026-10-10',
+    reviewedAt: '2026-11-28',
     verification: { pricing: 'partial', freeTier: 'verified', network: 'verified', video: 'verified' },
   },
   {
@@ -94,15 +94,15 @@ export default [
       'The first paid bandwidth tier, up to 10 TB/month, ranges from $0.12 to $0.28/GB by region. South Korea is $0.28/GB; Europe and North America are $0.12/GB.',
       'The next 10 TB ranges from $0.08 to $0.24/GB. Requests above the free allowance start at $0.01 per 10,000. High-volume pricing is custom.',
     ],
-    networkNote: "622 Tbps of connected global capacity, updated June 30, 2026; includes Seoul.",
-    networkCapacity: {"display": "622 Tbps", "valueTbps": 622, "metric": "Connected global network capacity", "status": "verified", "claimedAt": "2026-06-30", "checkedAt": "2026-10-10"},
+    networkNote: "655 Tbps of connected global capacity as of September 30, 2026. The network includes Seoul.",
+    networkCapacity: {"display": "655 Tbps", "valueTbps": 655, "metric": "Connected global network capacity", "status": "verified", "claimedAt": "2026-09-30", "checkedAt": "2026-11-28"},
     sources: [
       { label: 'Pricing', url: 'https://www.fastly.com/pricing', fields: ['pricing', 'freeTier'] },
       { label: 'Network', url: 'https://www.fastly.com/network-map', fields: ['network'] },
       { label: 'Video delivery', url: 'https://www.fastly.com/products/streaming-media/video-on-demand', fields: ['video'] },
       { label: 'Live streaming', url: 'https://www.fastly.com/products/live-streaming', fields: ['video'] },
     ],
-    reviewedAt: '2026-10-10',
+    reviewedAt: '2026-11-28',
     verification: { pricing: 'verified', freeTier: 'verified', network: 'verified', video: 'verified' },
   },
   {
