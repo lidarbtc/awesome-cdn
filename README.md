@@ -30,6 +30,7 @@ A personal shortlist of CDNs for individual developers and startups, with practi
 - [Google Cloud CDN](#google-cloud-cdn)
 - [Azure Front Door](#azure-front-door)
 - [Sucuri](#sucuri)
+- [Hippius CDN](#hippius-cdn)
 - [Closed CDN Services](#closed-cdn-services)
   - [StackPath](#stackpath)
   - [Edgio](#edgio)
@@ -360,6 +361,23 @@ A personal shortlist of CDNs for individual developers and startups, with practi
 - Pricing
   - Basic Firewall: from $9.99/month for one site, including the CDN.
   - [Pricing page](https://sucuri.net/website-firewall/)
+
+### [Hippius CDN](https://hippius.com/cdn)
+
+- Description
+  - Serves files from a Hippius S3 bucket. Other origins are not supported yet.
+  - Small network: cache nodes in France and Australia only. Oceania is served from Australia, everyone else from France.
+  - Each zone has a monthly spend cap ($20 by default). At the cap the zone is paused and returns 503.
+- Network capacity
+  - Not published. Each cache node serves a zone at up to 2 Gbps. [Limits](https://docs.hippius.com/use/cdn).
+- Have a free plan?
+  - No. After a $1 payment ($5 by card), 50GB/month of Europe traffic is included.
+- Pricing
+  - Europe and default: $0.01/GB
+  - Oceania: $0.06/GB
+  - Requests: $0.002 per 10,000.
+  - Custom domain: first one included, then $1/month each.
+  - [Pricing page](https://hippius.com/pricing)
 
 ## Closed CDN Services
 
